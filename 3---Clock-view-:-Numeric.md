@@ -45,7 +45,7 @@ Example 1 | Example 2
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/3.png) |
 
-### 1. The format : 
+### 2. The format : 
 For analogical clock, it could be in two different formats: either 24-hours format, or 12-hours format with AM, PM indications.
 This attribute is based on a related enumeration. 
 
@@ -62,7 +62,7 @@ Example 1 | Example 2
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/2.png) |
 
-### 1. The seconds : 
+### 3. The seconds : 
 By default, the **numeric** clock is based on hours and minutes values. Developers have the choice to show or hide second values in both formats.
    * **numeric_show_seconds** : show or hide seconds values, default value _False_
 
