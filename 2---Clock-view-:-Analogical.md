@@ -126,4 +126,4 @@ The analogical clock could have also a circular background that can add a more c
 
 Example 1 | Example 2 | Example 3
 :---:|:---: |:---:
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/3.png)|
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/bg/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/bg/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/bg/3.png)|
