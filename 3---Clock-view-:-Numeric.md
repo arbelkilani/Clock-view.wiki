@@ -68,4 +68,4 @@ By default, the **numeric** clock is based on hours and minutes values. Develope
 
 Example 1 | Example 2 
 :---:|:---: 
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/3.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/2.png) |
