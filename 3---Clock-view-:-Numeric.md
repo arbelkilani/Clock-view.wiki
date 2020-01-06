@@ -61,3 +61,11 @@ which can be used by the following attribute :
 Example 1 | Example 2 
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/2.png) |
+
+### 1. The seconds : 
+By default, the **numeric** clock is based on hours and minutes values. Developers have the choice to show or hide second values in both formats.
+   * **numeric_show_seconds** : show or hide seconds values, default value _False_
+
+Example 1 | Example 2 
+:---:|:---: 
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/3.png) |
