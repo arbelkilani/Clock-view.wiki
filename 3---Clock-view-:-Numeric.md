@@ -60,4 +60,4 @@ which can be used by the following attribute :
 
 Example 1 | Example 2 
 :---:|:---: 
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/2.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/3.png) |
