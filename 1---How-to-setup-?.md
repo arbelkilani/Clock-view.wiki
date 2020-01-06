@@ -1,11 +1,11 @@
-In order to setup this library in your own project you can use Gradle to able it.<br/><br/>
-### Gradle 
-Add it in your root <b>build.gradle</b> project level file at the end of repositories section :
+In order to set up this library in your own project, you can use Gradle to able it.
+
+## Gradle 
+Add it in your root <b>build.gradle</b> project-level file at the end of repositories section :
 
 ```xml
 allprojects {
     repositories {
-        ...
         maven { url 'https://jitpack.io' }
     }
 }
