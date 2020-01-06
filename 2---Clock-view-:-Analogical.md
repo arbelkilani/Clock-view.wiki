@@ -21,7 +21,7 @@ A little circle that is located inside the hole circular view for the clock and 
    * **center_outer_color** : color of a border around the center, default value _Color.BLACK_
 
 app:show_center="false" | app:show_center="true"<br/>app:center_inner_color="@color/red"<br/>app:center_outer_color="@color/gray" | app:show_center="true"<br/>app:center_inner_color="@color/black"<br/>app:center_outer_color="@color/black"
-:-------------------------:|:-------------------------: |:-------------------------:
+:------:|:------: |:------:
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_3.png)|
 
 ### 2. The border : 
