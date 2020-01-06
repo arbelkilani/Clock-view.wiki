@@ -113,3 +113,7 @@ which lead us to the following attributes :
    * **hours_values_font** : set font for hours values, default value _R.font.proximanovathin_
    * **show_minutes_value** : enable or not showning minutes values, default value _false_.
    * **minutes_values_factor** :  set factor for minutes values disposition. Should be between **0.2f** and **0.9f**, default value _0.4f_
+
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/3.png)|
