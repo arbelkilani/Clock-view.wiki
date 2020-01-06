@@ -44,3 +44,20 @@ The developer can change numbers color in order to adapt the clock widget to his
 Example 1 | Example 2 
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/3.png) |
+
+### 1. The format : 
+For analogical clock, it could be in two different formats: either 24-hours format, or 12-hours format with AM, PM indications.
+This attribute is based on a related enumeration. 
+
+```java
+public enum ClockNumericFormat {
+    hour_12(0), hour_24(1);
+}
+```
+which can be used by the following attribute : 
+
+   * **numeric_format** : format could be either **hour_12** or **hour_24**, default value _ClockNumericFormat.hour_12_
+
+Example 1 | Example 2 
+:---:|:---: 
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/format/2.png) |
