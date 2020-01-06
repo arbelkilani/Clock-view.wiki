@@ -120,8 +120,6 @@ Example 1 | Example 2 | Example 3
 
 ### 7. Background : 
 The analogical clock could have also a circular background that can add a more custom UI touch.
-   * **show_seconds_needle** : enable showing needle for the seconds value, default value _false_.
-   * **seconds_needle_color** : set color for the seconds needle once showSecondsNeedle is set to true, default value _Color.BLACK_
    * **clock_background** : set a custom drawable background for the clock, default value _NULL_
 
 Example 1 | Example 2 | Example 3
