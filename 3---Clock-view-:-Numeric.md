@@ -37,12 +37,10 @@ NumericTheme numericTheme = new NumericTheme.NumericThemeBuilder()
 clock.setNumericTheme(numericTheme);
 ```
 
-### 1. The center : 
-A little circle that is located inside the hole circular view for the clock and link between different needles.
-   * **show_center** : either show or hide center between needles, default value _false_.
-   * **center_inner_color** : color of the center, default value _Color.LTGRAY_
-   * **center_outer_color** : color of a border around the center, default value _Color.BLACK_
+### 1. The color : 
+The developer can change numbers color in order to adapt the clock widget to his own application palette.
+   * **numbers_color** : color of the analogical numbers, default value _Color.BLACK_
 
-Example 1 | Example 2 | Example 3
-:---:|:---: |:---:
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/3.png)|
+Example 1 | Example 2 
+:---:|:---: 
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/color/3.png) |
