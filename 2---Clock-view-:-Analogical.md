@@ -12,7 +12,32 @@ Clock clock = findViewById(R.id.clock);
 clock.setStyle(ClockType.analogical);
 ```
 
-By choosing to set the **analogical** type, the **Clock** class offer, developers over _15 attributes_ in order to help them to _customize_ their own style or features for the Clock object created : 
+By choosing to set the **analogical** type, the **Clock** class offer, developers over _15 attributes_ in order to help them to _customize_ their own style or features for the Clock object created. 
+All the attributes could be set either using XML attributes in the Clock tag or using Java code like shown in the next example : 
+
+```xml
+<com.arbelkilani.clock.Clock
+   android:id="@+id/clock"
+   android:layout_width="match_parent"
+   android:layout_height="match_parent"
+   app:show_border="true"
+   app:border_color="@color/orange"/>
+```
+```java
+Clock clock = findViewById(R.id.clock);
+clock.setClockBackground(R.drawable.background_1);
+clock.setShowBorder(true);
+clock.setShowHoursProgress(true);
+
+// or using ClockThemeBuilder class
+
+ClockTheme clockTheme = new ClockTheme.ClockThemeBuilder()
+         .showBorder(true, R.color.orange)
+         .showHoursValues(true)
+         .showHoursProgress(true, R.color.red)
+         .build();
+clock.setTheme(clockTheme);
+```
 
 ### 1. The center : 
 A little circle that is located inside the hole circular view for the clock and link between different needles.
