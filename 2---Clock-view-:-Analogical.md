@@ -1,4 +1,4 @@
-To set the **analogical** mode for the **Clock** object you can use either xml or java implementation. 
+To set the **analogical** mode for the **Clock** object you can use either XML or Java implementation. 
 
 ```xml
 <com.arbelkilani.clock.Clock
@@ -20,7 +20,80 @@ A little circle that is located inside the hole circular view for the clock and 
    * **center_inner_color** : color of the center, default value _Color.LTGRAY_
    * **center_outer_color** : color of a border around the center, default value _Color.BLACK_
 
+app:show_center="false" | app:show_center="true"<br/>app:center_inner_color="@color/red"<br/>app:center_outer_color="@color/gray" | app:show_center="true"<br/>app:center_inner_color="@color/black"<br/>app:center_outer_color="@color/black"
+:-------------------------:|:-------------------------: |:-------------------------:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_3.png)|
+
 ### 2. The border : 
 Analogical Clock is a circular shape, so it could have or not a border.
    * **show_border** : either show or hide circular border, default value _false_.
    * **border_color** : define a color for the border, default value _Color.BLACK_
+
+### 3. The progress : 
+In order to create a custom UI, we use the progress that presents hours, minutes or even seconds values in related circular progress. 
+Developers are free to choose which progress to _show_ or _hide_, define their _colors_ and their _thickness factor_
+   * **show_hours_progress** : enable showing hours circular progress, default value _false_
+   * **hours_progress_color** : set color for the circular progress that show hours value., default value _Color.BLACK_
+   * **show_minutes_progress** : enable showing minutes circular progress, default value _false_
+   * **minutes_progress_color** : set color for the circular progress that show minutes value, default value _Color.BLACK_
+   * **minutes_progress_factor** : set factor for the miutes progress position, should be between **0.2f** and **0.5f**, default value _0.4f_
+   * **show_seconds_progress** : enable showing seconds circular progress, default value _false_
+   * **seconds_progress_color** : set color for the circular progress that show seconds value, default value _Color.BLACK_
+   * **seconds_progress_factor** : set factor for the seconds progress position, should be between **0.2f** and **0.9f**, default value _0.7f_
+
+### 4. The needles : 
+Analogical Clock has basically 2 needles, one for the hours and a second for the minutes values.
+Developers can choose to add or not a needle for the second's value and change all needles color.
+   * **show_seconds_needle** : enable showing needle for the seconds value, default value _false_.
+   * **seconds_needle_color** : set color for the seconds needle once showSecondsNeedle is set to true, default value _Color.BLACK_
+   * **hours_needle_color** : set color for the hours needle, default value _Color.BLACK_
+   * **minutes_needle_color** : set color for the minutes needle, default value _Color.BLACK_
+
+### 5. The degrees : 
+Degrees are also a UI feature that helps developers to image their own design for the Analogical Clock.
+Developers can also choose either to show or hide the degrees and more important two more enumerations could be used to define **degree type** and **disposition steps**. 
+```java
+public enum ClockDegreeType {
+    line(0), circle(1), square(2);
+}
+```
+
+```java
+public enum ClockDegreeStep {
+    quarter(90), full(6), twelve(30);
+}
+```
+which means the listed attributes : 
+   * **show_degree** : enable showing or hiding degrees, default value _false_.
+   * **degree_color** : set degrees color., default value _Color.BLACK_
+   * **degree_type** : degrees could be on **line**, **circle** or **square** shapes, default value _ClockDegreeType.line_
+   * **degree_step** : degrees could be set in 3 types : **quarter**, **full** or **twelve**., _ClockDegreeStep.full_
+
+### 6. The values : 
+Values are the biggest concentration of attributes because they can enormously define how much the developer is on customizing his own widget. 
+More than enabling the Show/Hide features or the colors, developers can also define the **font type** of the shown values, the **thickness factor**, and **type**, **disposition**, and **step** which are defined as enumerations. 
+
+```java
+public enum ClockValueType {
+    none(-1), roman(0), arabic(1);
+}
+```
+
+```java
+public enum ClockValueDisposition {
+    regular(-1), alternate(0);
+}
+```
+
+```java
+public enum ClockValueStep {
+    quarter(90), full(30);
+}
+```
+
+which lead us to the following attributes : 
+   * **show_hours_values** : show clock hours values, default value _false_.
+   * **hours_values_color** : set color for hours values, default value _Color.BLACK_
+   * **hours_values_font** : set font for hours values, default value _R.font.proximanovathin_
+   * **show_minutes_value** : enable or not showning minutes values, default value _false_.
+   * **minutes_values_factor** :  set factor for minutes values disposition. Should be between **0.2f** and **0.9f**, default value _0.4f_
