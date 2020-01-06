@@ -45,6 +45,10 @@ Developers are free to choose which progress to _show_ or _hide_, define their _
    * **seconds_progress_color** : set color for the circular progress that show seconds value, default value _Color.BLACK_
    * **seconds_progress_factor** : set factor for the seconds progress position, should be between **0.2f** and **0.9f**, default value _0.7f_
 
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/progress/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/progress/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/progress/3.png)|
+
 ### 4. The needles : 
 Analogical Clock has basically 2 needles, one for the hours and a second for the minutes values.
 Developers can choose to add or not a needle for the second's value and change all needles color.
@@ -52,6 +56,10 @@ Developers can choose to add or not a needle for the second's value and change a
    * **seconds_needle_color** : set color for the seconds needle once showSecondsNeedle is set to true, default value _Color.BLACK_
    * **hours_needle_color** : set color for the hours needle, default value _Color.BLACK_
    * **minutes_needle_color** : set color for the minutes needle, default value _Color.BLACK_
+
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/needle/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/needle/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/needle/3.png)|
 
 ### 5. The degrees : 
 Degrees are also a UI feature that helps developers to image their own design for the Analogical Clock.
@@ -72,6 +80,10 @@ which means the listed attributes :
    * **degree_color** : set degrees color., default value _Color.BLACK_
    * **degree_type** : degrees could be on **line**, **circle** or **square** shapes, default value _ClockDegreeType.line_
    * **degree_step** : degrees could be set in 3 types : **quarter**, **full** or **twelve**., _ClockDegreeStep.full_
+
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/degree/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/degree/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/degree/3.png)|
 
 ### 6. The values : 
 Values are the biggest concentration of attributes because they can enormously define how much the developer is on customizing his own widget. 
