@@ -20,9 +20,9 @@ A little circle that is located inside the hole circular view for the clock and 
    * **center_inner_color** : color of the center, default value _Color.LTGRAY_
    * **center_outer_color** : color of a border around the center, default value _Color.BLACK_
 
-app:show_center="false" | app:show_center="true"<br/>app:center_inner_color="@color/red"<br/>app:center_outer_color="@color/gray" | app:show_center="true"<br/>app:center_inner_color="@color/black"<br/>app:center_outer_color="@color/black"
-:------:|:------: |:------:
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/analogical_center_3.png)|
+app:show_center="false" | app:show_center="true"<br/>app:center_inner_color="@color/red"<br/>app:center_outer_color="@color/gray" | app:show_center="true"<br/>app:center_inner_color="@color/black"<br/>app:center_outer_color="@android:color/transparent"
+:---|:--- |:---
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/3.png)|
 
 ### 2. The border : 
 Analogical Clock is a circular shape, so it could have or not a border.
