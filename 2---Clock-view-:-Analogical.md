@@ -20,14 +20,18 @@ A little circle that is located inside the hole circular view for the clock and 
    * **center_inner_color** : color of the center, default value _Color.LTGRAY_
    * **center_outer_color** : color of a border around the center, default value _Color.BLACK_
 
-app:show_center="false" | app:show_center="true"<br/>app:center_inner_color="@color/red"<br/>app:center_outer_color="@color/gray" | app:show_center="true"<br/>app:center_inner_color="@color/black"<br/>app:center_outer_color="@android:color/transparent"
-:---|:--- |:---
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/center/3.png)|
 
 ### 2. The border : 
 Analogical Clock is a circular shape, so it could have or not a border.
    * **show_border** : either show or hide circular border, default value _false_.
    * **border_color** : define a color for the border, default value _Color.BLACK_
+
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/border/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/border/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/border/3.png)|
 
 ### 3. The progress : 
 In order to create a custom UI, we use the progress that presents hours, minutes or even seconds values in related circular progress. 
