@@ -117,3 +117,13 @@ which lead us to the following attributes :
 Example 1 | Example 2 | Example 3
 :---:|:---: |:---:
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/values/3.png)|
+
+### 7. Background : 
+The analogical clock could have also a circular background that can add a more custom UI touch.
+   * **show_seconds_needle** : enable showing needle for the seconds value, default value _false_.
+   * **seconds_needle_color** : set color for the seconds needle once showSecondsNeedle is set to true, default value _Color.BLACK_
+   * **clock_background** : set a custom drawable background for the clock, default value _NULL_
+
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/analogical/background/3.png)|
