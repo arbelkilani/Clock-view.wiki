@@ -11,6 +11,7 @@ This library offers 4 enumerations that define different types to use the **Cloc
 
 ## Screenshots : 
 
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/clock_screen.png)
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch_screen.png)
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter_screen.png)
+Clock                      |  Stopwatch                 |  Time Counter
+:-------------------------:|:-------------------------: |:-------------------------:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/clock_screen.png)  |  ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch_screen.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter_screen.png) |
+
