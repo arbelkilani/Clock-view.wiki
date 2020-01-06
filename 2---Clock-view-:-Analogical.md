@@ -13,6 +13,7 @@ clock.setStyle(ClockType.analogical);
 ```
 
 By choosing to set the **analogical** type, the **Clock** class offer, developers over _15 attributes_ in order to help them to _customize_ their own style or features for the Clock object created. 
+
 All the attributes could be set either using XML attributes in the Clock tag or using Java code like shown in the next example : 
 
 ```xml
