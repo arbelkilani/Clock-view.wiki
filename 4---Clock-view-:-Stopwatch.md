@@ -14,11 +14,15 @@ Clock clock = findViewById(R.id.clock);
 clock.setStyle(ClockType.ClockType.stopwatch);
 ```
 
-### 1. Methods
+Example 1 | Example 2 | Example 3
+:---:|:---: |:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/3.png)|
+
+## Methods
 
 In order to interact with the **Stopwatch**, a list of methods are implemented within the Clock class that enables developers to : 
 
-#### - Run the stopwatch
+### 1. Running the stopwatch : 
 
 To run the stopwatch, developers should call for the **runStopwatch** method. 
 By calling this method the stopwatch will start counting for a lap of time desired. 
@@ -27,7 +31,7 @@ By calling this method the stopwatch will start counting for a lap of time desir
 clock.runStopwatch();
 ```
 
-####  - Pause the stopwatch
+### 2. Pausing the stopwatch : 
 
 The stopwatch could be paused at a specific value, depending on the user click that calls for pauseStopwach method.
 
@@ -35,7 +39,7 @@ The stopwatch could be paused at a specific value, depending on the user click t
 clock.pauseStopwatch();
 ```
 
-#### - Stop the stopwatch
+### 3. Stopping the stopwatch : 
 
 Also, the user has the possibility to stop the stopwatch and **reset** values to its initial state. 
 
@@ -43,7 +47,7 @@ Also, the user has the possibility to stop the stopwatch and **reset** values to
 clock.stopStopWatch();
 ```
 
-#### - Save a stopwatch value
+### 4. Saving value : 
 
 Stopwatch clock type has the possibility to save at the click moment to save the current value.
 
@@ -89,6 +93,16 @@ public void onStopwatchStateChanged(StopwatchState stopwatchState) {
    Log.i(TAG, "Stopwatch state = " + stopwatchState.name());   
 }
 ```
+
+## Attributes
+
+Same for the analogical and numeric mode, the user of the Clock-view library can customize the UI render of the stopwatch. 
+
+### 1. The color : 
+The developer can change the color of the numbers. 
+   * **numbers_color** : set the color of the numbers, default value _false_.
+
+
 
 
 
