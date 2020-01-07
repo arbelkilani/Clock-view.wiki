@@ -130,7 +130,7 @@ Example 1 | Example 2
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/color/1.png) |
 
-### 1. The font : 
+### 2. The font : 
 Numbers font could also be modified and changed by using @font resources.
    * **stopwatch_font** : change the default font , default value _R.font.proxima_nova_regular_.
 
