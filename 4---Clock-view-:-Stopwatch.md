@@ -96,15 +96,46 @@ public void onStopwatchStateChanged(StopwatchState stopwatchState) {
 
 ## Attributes
 
-Same for the analogical and numeric mode, the user of the Clock-view library can customize the UI render of the stopwatch. 
+As defined in the analogical section, attributes to customize more the **numeric** clock type are offered by the library and could be set by either XML or Java implementations.
+
+```xml
+<com.arbelkilani.clock.Clock
+    android:id="@+id/stopwatch"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:numbers_color="@color/red"
+    app:stopwatch_font="@font/hunters"
+    app:clock_type="stopwatch"/>
+```
+```java
+Clock stopwatch = findViewById(R.id.stopwatch);
+stopwatch.setStopwatchTypeFace(R.font.hunters);
+
+// or using StopwatchThemeBuilder class
+
+StopwatchTheme stopwatchTheme = new StopwatchTheme.StopwatchThemeBuilder()
+           .setColor(R.color.dark_blue)
+           .setFont(R.font.hunters)
+           .build();
+stopwatch.setStopwatchTheme(stopwatchTheme);
+```
+
+A list of attributes are offered (hope to add new mores in the few coming updates) enables developers to customize their own gadget. 
 
 ### 1. The color : 
 The developer can change the color of the numbers. 
-   * **numbers_color** : set the color of the numbers, default value _false_.
+   * **numbers_color** : set the color of the numbers, default value _Color.BLACK_.
 
+Example 1 | Example 2 
+:---:|:---: 
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/color/1.png) |
 
+### 1. The font : 
+Numbers font could also be modified and changed by using @font resources.
+   * **stopwatch_font** : change the default font , default value _R.font.proxima_nova_regular_.
 
-
-
+Example 1 | Example 2 
+:---:|:---: 
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/font/1.png) |
 
 
