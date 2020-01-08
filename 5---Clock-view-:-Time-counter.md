@@ -11,7 +11,7 @@ Using **Clock** class developers can call for all **time counter** features by s
 ```
 ```java
 Clock timeCounter = findViewById(R.id.time_counter);
-timeCounter.setStyle(ClockType.ClockType.time_counter);
+timeCounter.setClockType(ClockType.time_counter);
 ```
 
 Example 1 | Example 2 | Example 3
@@ -96,7 +96,7 @@ As defined in the analogical, numeric pr stopwatch section, attributes to custom
     android:id="@+id/time_counter"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    app:numbers_color="@color/red"
+    app:values_color="@color/red"
     app:clock_type="time_counter"/>
 ```
 ```java
@@ -105,20 +105,58 @@ timeCounter.setStopwatchTypeFace(R.font.hunters);
 
 // or using StopwatchThemeBuilder class
 
-StopwatchTheme stopwatchTheme = new StopwatchTheme.StopwatchThemeBuilder()
-           .setColor(R.color.dark_blue)
-           .setFont(R.font.hunters)
+TimeCounterTheme timeCounterTheme = new TimeCounterTheme.TimeCounterThemeBuilder()
+           .setShowProgress(true)
+           .setProgressColor(R.font.hunters)
            .build();
-stopwatch.setStopwatchTheme(stopwatchTheme);
+timeCounterTheme.setTimeCounterTheme(timeCounterTheme);
 ```
 
 A list of attributes are offered (hope to add new mores in the few coming updates) enables developers to customize their own gadget. 
 
 ### 1. The color : 
 The developer can change the color of the numbers. 
-   * **numbers_color** : set the color of the numbers, default value _Color.BLACK_.
+   * **values_color** : set the color of the numbers, default value _Color.BLACK_.
 
 Example 1 | Example 2 
 :---:|:---: 
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/stopwatch/color/1.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/color/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/color/2.png) |
 
+### 2. The font : 
+The developer can change the color of the numbers. 
+   * **values_font** : set the font of the numbers, default value _R.font.proxima_nova_regular_.
+
+Example 1 | Example 2 | Example 3
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/2.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/3.png) |
+
+### 3. The border : 
+The **time counter** type could handle a border, which could be customized in terms of color and of corners radius value in order to get various themes.
+
+Clock class offers a new enumeration to handle different **border shapes**. 
+
+```java
+public enum BorderStyle {
+    rectangle(0), circle(1), rounded_rectangle(2);
+}
+```
+
+Border related attributes are listed as shown next : 
+   * **show_border** : show or hide the border, default value _False_
+   * **border_color** : customize the border with specific color, default value _Color.BLACK_
+   * **border_style** : the style could be one the enumeration elements : **rectangle** , **circle** or **rounded_rectangle**, default value _BorderStyle.rectangle_
+   * **border_radius_rx** : set corner radius on x axis, default value _50_
+   * **border_radius_ry** : set corner radius on y axis, default value _50_
+
+Example 1 | Example 2 | Example 3
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/border/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/border/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/border/3.png)
+
+### 4. The background : 
+The time counter type could have also a circular, rectangle or rounded corner rectangle background that can add a more custom UI touch.
+   * **clock_background** : set a custom drawable background for the clock, default value _NULL_
+
+Example 1 | Example 2 
+:---:|:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/background/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/background/2.png) |
