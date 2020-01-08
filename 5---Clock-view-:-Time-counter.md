@@ -129,7 +129,7 @@ The developer can change the color of the numbers.
 Example 1 | Example 2 | Example 3
 :---:|:---:|:---:
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/2.png) |
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/3.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/time_counter/font/3.png)
 
 ### 3. The border : 
 The **time counter** type could handle a border, which could be customized in terms of color and of corners radius value in order to get various themes.
