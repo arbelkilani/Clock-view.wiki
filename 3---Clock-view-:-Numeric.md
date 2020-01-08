@@ -67,7 +67,7 @@ The developer can set his custom font to the shown values.
 
 Example 1 | Example 2 
 :---:|:---: 
-![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/font/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/font/3.png) |
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/font/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/font/2.png) |
 
 ### 4. The seconds (show/hide) : 
 By default, the **numeric** clock is based on hours and minutes values. Developers have the choice to show or hide second values in both formats.
@@ -76,3 +76,25 @@ By default, the **numeric** clock is based on hours and minutes values. Develope
 Example 1 | Example 2 
 :---:|:---: 
 ![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/seconds/2.png) |
+
+### 4. The border : 
+The numeric type could handle a border, which could be customized in terms of color and of corners radius value in order to get various themes.
+
+Clock class offers a new enumeration to handle different border's shapes. 
+
+```java
+public enum BorderStyle {
+    rectangle(0), circle(1), rounded_rectangle(2);
+}
+```
+
+Border related attributes are listed as shown next : 
+   * **show_border** : show or hide the border, default value _False_
+   * **border_color** : customize the border with specific color, default value _Color.BLACK_
+   * **border_style** : the style could be one the enumeration elements : **rectangle** , **circle** or **rounded_rectangle**, default value _BorderStyle.rectangle_
+   * **border_radius_rx** : set corner radius on x axis, default value _50_
+   * **border_radius_ry** : set corner radius on y axis, default value _50_
+
+Example 1 | Example 2 | Example 3
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/border/1.png)  |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/border/2.png) |![](https://raw.githubusercontent.com/arbelkilani/Clock-view/master/wiki/numeric/border/3.png)
