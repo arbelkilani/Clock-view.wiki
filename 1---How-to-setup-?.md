@@ -14,6 +14,28 @@ Add the dependency in <b>build.gradle</b> app level file
 
 ```xml
 dependencies {
-    implementation 'com.github.arbelkilani:Clock-view:1.1.5'
+    implementation 'com.github.arbelkilani:Clock-view:2.1.0'
 }
+```
+
+## Maven 
+
+Add the JitPack repository to your build file
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
+Add the dependency
+
+```xml
+<dependency>
+    <groupId>com.github.arbelkilani</groupId>
+         <artifactId>Clock-view</artifactId>
+	 <version>2.1.0</version>
+    </dependency>
 ```
