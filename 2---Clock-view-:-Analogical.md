@@ -30,7 +30,7 @@ clock.setClockBackground(R.drawable.background_1);
 clock.setShowCenter(true);
 clock.setShowHoursValues(true);
 
-// or using ClockThemeBuilder class
+// or using AnalogicalThemeBuilder class
 
 AnalogicalTheme analogicalTheme = new AnalogicalTheme.AnalogicalThemeBuilder()
          .setShowBorder(true)
@@ -138,7 +138,6 @@ which lead us to the following attributes :
    * **values_color** : set color for the values, default value _Color.BLACK_
    * **show_hours_values** : show clock hours values, default value _false_
    * **hours_values_color** : set color for hours values, default value _Color.BLACK_
-   * **hours_values_font** : set font for hours values, default value _R.font.proximanovathin_
    * **show_minutes_value** : enable or not showning minutes values, default value _false_.
    * **minutes_values_factor** :  set factor for minutes values disposition. Should be between **0.2f** and **0.9f**, default value _0.4f_
    * **clock_value_step** :  set the value step either **quarter** or **full**, default value _ValueStep.full_
